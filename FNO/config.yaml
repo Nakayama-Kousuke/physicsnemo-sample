@@ -45,7 +45,7 @@ training:
   resolution: 256
   batch_size: 64
   rec_results_freq : 8
-  max_pseudo_epochs: 256
+  max_pseudo_epochs: 24
   pseudo_epoch_sample_size: 2048
 
 validation:

@@ -1,0 +1,4 @@
+[10:50:56 - darcy_fno - WARNING] [93mModel FourierNeuralOperator does not support AMP on GPUs, turning off[0m
+[10:50:56 - darcy_fno - WARNING] [93mModel FourierNeuralOperator does not support AMP on GPUs, turning off[0m
+[10:50:56 - darcy_fno - INFO] [92mTraining started...[0m
+[11:37:29 - darcy_fno - INFO] [92mTraining completed *yay*[0m
